@@ -1,4 +1,25 @@
 [   {
+        "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
+        "fileHash": "sha256-ab967919347900cc1ae83b796525b0d51309725fdafcd1407c7deceaa8542bc2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 43491,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 12,
+        "internalName": "AniKoto",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AniKoto.cs3",
+        "name": "AniKoto"
+    },
+    {
         "iconUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream/raw/refs/heads/builds/Icons/castleTv.png",
         "fileHash": "sha256-80e4bb6db3c1b70503a609ff1ead6ada49167f742111a16052bae1fe081981df",
         "apiVersion": 1,
