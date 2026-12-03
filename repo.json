@@ -1,0 +1,10 @@
+{
+  "name": "SahilB Flix",
+  "description": "Multi-Language Providers (OttSource, NetMirror, Anime,etc)",
+  "manifestVersion": 1,
+  "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream/",
+  "iconUrl": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Icons/RepoLogo.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/plugins.json"
+  ]
+}
