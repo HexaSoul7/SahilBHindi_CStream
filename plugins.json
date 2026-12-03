@@ -1,0 +1,22 @@
+[   {
+        "iconUrl": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/icons/castleTv.png",
+        "fileHash": "sha256-80e4bb6db3c1b70503a609ff1ead6ada49167f742111a16052bae1fe081981df",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 64492,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 48,
+        "internalName": "CastleTvProvider",
+        "description": "Castle TV Movies and Series Provider (Play in VLC or MPV for multi-audio support)",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/CastleTvProvider.cs3",
+        "name": "CastleTvProvider"
+   }
+]
