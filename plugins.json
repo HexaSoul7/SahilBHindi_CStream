@@ -40,7 +40,6 @@
         "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/CastleTvProvider.cs3",
         "name": "CastleTvProvider"
    },
-   [
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animesuge.cz&size=64",
         "fileHash": "sha256-b8077efe6672af9dd295fcb12c5c18836777aadfb7db850e8a68b95f9d435306",
@@ -615,5 +614,4 @@
         "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/XonProvider.cs3",
         "name": "XonProvider"
     }
-]
 ]
