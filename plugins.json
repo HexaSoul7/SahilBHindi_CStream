@@ -766,10 +766,10 @@
         "fileHash": "sha256-bab9c74fdc93fea697de297f61a8368fa94d23b351e0bb24abb16080fb6d4c4c"
     },
     {
-        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AniStream.cs3",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AniStream1.cs3",
         "status": 1,
         "version": 1,
-        "name": "AniStream",
+        "name": "AniStream1",
         "internalName": "AniStream",
         "authors": [
             "Sahil.R.B"
@@ -784,7 +784,7 @@
         ],
         "iconUrl": "https://anistream.one/og.png",
         "apiVersion": 1,
-        "fileHash": "sha256-14d3529bc15c12eeddc53c2aa59c242667a586ef167df2d9de620cba7250f117"
+        "fileHash": "sha256-f2101b11199a7241f411233178090acd4288198ce2042930941a5516cff751df"
     },
     {
         "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Anizone.cs3",
