@@ -39,5 +39,581 @@
         "description": "Castle TV Movies and Series Provider (Play in VLC or MPV for multi-audio support)",
         "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/CastleTvProvider.cs3",
         "name": "CastleTvProvider"
-   }
+   },
+   [
+    {
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animesuge.cz&size=64",
+        "fileHash": "sha256-b8077efe6672af9dd295fcb12c5c18836777aadfb7db850e8a68b95f9d435306",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 38768,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 12,
+        "internalName": "AnimeSuge",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AnimeSuge.cs3",
+        "name": "AnimeSuge"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
+        "fileHash": "sha256-2b8d486a54e44e9659479b3d666181d7f40efbf4df06a81aab469832501fe629",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 80438,
+        "status": 3,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Anime",
+            "Movies",
+            "TvSeries",
+            "Documentary"
+        ],
+        "version": 38,
+        "internalName": "BilibiliProvider",
+        "description": "Bilibili TV - International streaming platform for anime, movies, and variety shows (bilibili.tv)",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/BilibiliProvider.cs3",
+        "name": "BilibiliProvider"
+    },
+    {
+        "iconUrl": "https://cinedoze.tv/wp-content/uploads/2024/05/CineDoze.Com-Logo.png",
+        "fileHash": "sha256-6e32a2c6d48f737a69729ca0ea73ef9522d3b3baffad7c89da5d52e1b07d41c8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 85320,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "CineDozeProvider",
+        "description": "Bangla, Hindi dubbed, dual audio movies and web series from CineDoze",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/CineDozeProvider.cs3",
+        "name": "CineDozeProvider"
+    },
+    {
+        "iconUrl": "https://modapk.world/wp-content/uploads/2025/11/Et-90x90.png",
+        "fileHash": "sha256-be5b607bd7ef31de521cc998878399993412221cc4a10c10483f8abf7623c9aa",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 36993,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 37,
+        "internalName": "CineTvProvider",
+        "description": "Clone of Cinema, Memesapp , FilmTV etc",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/CineTvProvider.cs3",
+        "name": "CineTvProvider"
+    },
+    {
+        "iconUrl": "https://cinevood.garden/cinevood-logo.webp",
+        "fileHash": "sha256-0947b2af78cb3adfa598843100d29a1555a169b04fb629999a9b8519adc721e5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 98993,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 9,
+        "internalName": "CineVoodProvider",
+        "description": "Bollywood, Hollywood, Hindi dubbed and South movies & series from CineVood",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/CineVoodProvider.cs3",
+        "name": "CineVoodProvider"
+    },
+    {
+        "iconUrl": "https://static.vecteezy.com/system/resources/previews/021/069/387/non_2x/scary-face-clown-mascot-gaming-logo-design-vector.jpg",
+        "fileHash": "sha256-882d117360c0c1d096ce08b65e8c77b8f36612a85445d7cfb9df31603d240a70",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 20158,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "ClownIPTVProvider",
+        "description": "Clown IPTV - 28k+ live TV channels from around the world (HLS)",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/ClownIPTVProvider.cs3",
+        "name": "ClownIPTVProvider"
+    },
+    {
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6Fk12TZuAwMsmV_7MCdWJPgdSt884dECXwHCRp0gIBqdYl41aNDxf6jHc&s=10",
+        "fileHash": "sha256-b1e2bf8bb9c829fa37b3e7b10e9b617a050ecdf7423b6efbd575a496554814d3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 70217,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 116,
+        "internalName": "CNC Verse",
+        "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages CNC Verse",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/CNC Verse.cs3",
+        "name": "All OTT"
+    },
+    {
+        "iconUrl": "https://nmirror.in/wp-content/uploads/2026/08/NetMirror-2.webp",
+        "fileHash": "sha256-fb501f183f91f833dae106ce41a0079fbd0066e8ccb26e3adb7edffc232657ea",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 76243,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 14,
+        "internalName": "CNC Verse Mobile",
+        "description": "NetMirror Mobile API CNC Verse Mobile",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/CNC Verse Mobile.cs3",
+        "name": "CNC Verse Mobile"
+    },
+    {
+        "iconUrl": "https://www.dooflixapk.com/files/play_store_512.png",
+        "fileHash": "sha256-142d2c2c06e9d35b55734450cb99c3c238079e39a61f13673053b4c89ce9ea6c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 76229,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 39,
+        "internalName": "DoFlixProvider",
+        "description": "DoFlix Provider for Movies and TV Series",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/DoFlixProvider.cs3",
+        "name": "DoFlixProvider"
+    },
+    {
+        "iconUrl": "https://pbs.twimg.com/profile_images/1912000833111166976/PxkNEO1A_400x400.jpg",
+        "fileHash": "sha256-e559b9d663dcb35cff497f0128b8518709668973068c6277d9c598d7c3cc8964",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 17023,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 39,
+        "internalName": "EinthusanProvider",
+        "description": "Indian Multi-language HD Provider",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/EinthusanProvider.cs3",
+        "name": "EinthusanProvider"
+    },
+    {
+        "iconUrl": "https://rilstaticasset.akamaized.net/sites/default/files/2024-03/JPEG_Download_Jio-Logo-Colour-Green.jpg",
+        "fileHash": "sha256-25b16e25ca83db9ed984c95e9cdea3f93ee52ca1d2509e89231ce87f2c0eef2c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 37659,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "JioTVPlusProvider",
+        "description": "Jio TV+ premium live channels (Sun bouquet, sports & more)",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/JioTVPlusProvider.cs3",
+        "name": "JioTVPlusProvider"
+    },
+    {
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ2QuiaIBMcJA7qvbmvtXRmX4Xg2RzjlwYee1KqfENcA&s=10",
+        "fileHash": "sha256-54b5af772d54628ac3b82eb6a9ab5c0b1de1303d07fbf351742f74a8379df077",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 96516,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "AnimeMovie",
+            "AsianDrama"
+        ],
+        "version": 37,
+        "internalName": "MLSBDProvider",
+        "description": "The largest movie link store in Bangladesh",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MLSBDProvider.cs3",
+        "name": "MLSBDProvider"
+    },
+    {
+        "iconUrl": "https://s3-eu-west-1.amazonaws.com/tpd/logos/686b730bfbdd638395043e6b/0x0.png",
+        "fileHash": "sha256-c7fe80962fc6ea74465e9285e2de5d6d4b8a809689bf49814a0ca9f4372858b6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 66306,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 55,
+        "internalName": "MovieBoxProvider",
+        "description": "Multi Language Movies and Series Provider",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MovieBoxProvider.cs3",
+        "name": "MovieBoxProvider"
+    },
+    {
+        "iconUrl": "https://s3-eu-west-1.amazonaws.com/tpd/logos/686b730bfbdd638395043e6b/0x0.png",
+        "fileHash": "sha256-7a82dbda73a027092e4a65a51f886e8f82a1f33a266e6359728f99322cdad4aa",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 69578,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 57,
+        "internalName": "MovieBoxProviderIN",
+        "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MovieBoxProviderIN.cs3",
+        "name": "MovieBoxProviderIN"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/sQWZIwLrgC7CIrhm6d1I6aw7W_bZhYgoGqQ4swwSoDm7hgsgRTYTynXCfwd5uCcu4NswzBAbIqP2AOBpxCZd=s0-br30",
+        "fileHash": "sha256-6d531b67067339a2d8d277539b953738cef13428258e863b818fa91e3345d1f8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 69578,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "AnimeMovie",
+            "AsianDrama"
+        ],
+        "version": 29,
+        "internalName": "MovieLinkBDProvider",
+        "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MovieLinkBDProvider.cs3",
+        "name": "MovieLinkBDProvider"
+    },
+    {
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuZMz5pIXzixWPQxUj-EslBuhoqhDLh6mvvj3KoPM6SP4En2iEzKRAlqNy&s=10",
+        "fileHash": "sha256-24e54534a5bf934cb2618741a7bd088cf7b69111287abd7a87525d5cf5a80f61",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 65764,
+        "status": 1,
+        "language": "mx",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 6,
+        "internalName": "MoviePlusProvider",
+        "description": "Movie! Plus \u2014 Spanish/Latino movies & series (TMDB metadata, Yandex.Disk sources, no login)",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MoviePlusProvider.cs3",
+        "name": "MoviePlusProvider"
+    },
+    {
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqTbdjV1tfCTcdh2CaDL_wfCbzVCY8WoNxVqmdLvuJotPku5goZCKJvLOl&s=10",
+        "fileHash": "sha256-8e47c20d698cf00b36c397cf1ce2be8e800b1004487fa947a10d26732031acf5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 17111,
+        "status": 1,
+        "language": "te",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 34,
+        "internalName": "MoviezwapProvider",
+        "description": "Telugu Movies Provider - Moviezwap",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MoviezwapProvider.cs3",
+        "name": "MoviezwapProvider"
+    },
+    {
+        "iconUrl": "https://pikashowsapks.in/wp-content/uploads/2026/09/Pikashow-Apk-1.webp",
+        "fileHash": "sha256-5d6427b968487dde932ed1fd7501e52e16928a176a63abcc2ec858cd5ad20f0b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 58785,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 34,
+        "internalName": "PikashowProvider",
+        "description": "Stream movies and series from Pikashow",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/PikashowProvider.cs3",
+        "name": "PikashowProvider"
+    },
+    {
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBWOZRY4a_F7h-YdSOIH9WAaMBkiEvNNypXxYTHQVhbFklINY1fGkK5-0&s=10",
+        "fileHash": "sha256-188c1bedd5f15c4d8faca275b810230ef4b5ebbc790d72379d017e1e3db273e3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 79454,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Redowan, Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie",
+            "AsianDrama"
+        ],
+        "version": 54,
+        "internalName": "Rtally",
+        "description": "Movie and TV Series provider",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Rtally.cs3",
+        "name": "Rtally"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/refs/heads/master/Logos/SonyLIVProvider/logo.png",
+        "fileHash": "sha256-7d8f98dba682b987e517c2a6fbd28e55a5d8b08bde615e370b86217103b3234d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 17356,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "SonyLIVProvider",
+        "description": "SonyLIV movies & shows via jio",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/SonyLIVProvider.cs3",
+        "name": "SonyLIVProvider"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/7geBQBtW_yN70BU81Oi2SoZvYsj5VoYrI4FmUNdqWQlchtExJb7XE_1BQysGzgJ6mBU",
+        "fileHash": "sha256-1c3df31f88c2ffe5489f32640ca986bd581eb39d098a67cd9ea6e550ae828f98",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 42284,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 36,
+        "internalName": "StreamFlixProvider",
+        "description": "StreamFlix Multi Language Movies and Series Provider",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/StreamFlixProvider.cs3",
+        "name": "StreamFlixProvider"
+    },
+    {
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR2vIpWAYAF7vdeNMtl9cbo1OZUdnX5mSGo07P8V-K1w&s=10",
+        "fileHash": "sha256-a1b2b2fd337d8988b796b94148af49fbd564f44ef37f6583b88fb7911feb0635",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 30157,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 42,
+        "internalName": "TamilDhoolProvider",
+        "description": "Tamil Tv Serial/Shows Provider",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/TamilDhoolProvider.cs3",
+        "name": "TamilDhoolProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tamilian.io&sz=%size%",
+        "fileHash": "sha256-79708464d99a1784dc7be6b43e0cfff9ac24b92d2c361de87c69638dc9460e05",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 30162,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movies"
+        ],
+        "version": 34,
+        "internalName": "Tamilian",
+        "description": "Movies (Tamil)",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Tamilian.cs3",
+        "name": "Tamilian"
+    },
+    {
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHKBsYaG3MXqSeRn71422q_NY7GBGJpLNtVYjml-m3TQ&s=10",
+        "fileHash": "sha256-cd75e0edcaf572f1753ba51aadd85b1905311df8d7a3f38889c57d97e1ea1351",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 12517,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 42,
+        "internalName": "TamilUltraProvider",
+        "description": "Indian Live TV Provider",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/TamilUltraProvider.cs3",
+        "name": "TamilUltraProvider"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/t0nTVm916cKHBbZT5xVqgoOE2CCQ4mbuzNJHsM2rhtFUe5BZj5Qm7XZPZIJF9-wAo96SdoofJnTePcXYljwxrA=s0-br30",
+        "fileHash": "sha256-5e12a9c1a5c6cb1194047fd41387b5f26b5146f4b9f784b4dd602711586e988e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 40120,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "megix",
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama",
+            "Anime"
+        ],
+        "version": 2,
+        "internalName": "VegaMoviesProvider",
+        "description": "VegaMovies and Rogmovies: Bollywood, Hollywood, dubbed movies, series, anime and K-dramas",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/VegaMoviesProvider.cs3",
+        "name": "VegaMoviesProvider"
+    },
+    {
+        "iconUrl": "https://editorialge.com/wp-content/uploads/2023/07/Watch32..jpg",
+        "fileHash": "sha256-57a940deb4c8444c387ec6f8622e871e8db9db08a06abd3d1fde3adf49c53afa",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 25383,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 37,
+        "internalName": "Watch32",
+        "description": "Watch32 is a Free Movies streaming site with over 10000 movies and TV-Series.",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Watch32.cs3",
+        "name": "Watch32"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
+        "fileHash": "sha256-11cc03804b3f259cc26e0a98c1190b434e6c9b2ecfb3b8cd519242e3f6c2910d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "fileSize": 40490,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "version": 37,
+        "internalName": "XonProvider",
+        "description": "Xon Provider for Anime and Cartoons - Tamil, Hindi, Telugu, English, Japanese",
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/XonProvider.cs3",
+        "name": "XonProvider"
+    }
+]
 ]
