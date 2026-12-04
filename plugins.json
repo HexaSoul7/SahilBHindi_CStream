@@ -633,5 +633,597 @@
         "description": "Xon Provider for Anime and Cartoons - Tamil, Hindi, Telugu, English, Japanese",
         "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/XonProvider.cs3",
         "name": "XonProvider"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/4khdHub.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "4khdHub",
+        "internalName": "4khdHub",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "4khdHub: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K \u2014",
+        "fileSize": 70937,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://i.postimg.cc/DZpW6Xfb/4khdhub.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-16a7e29a3ab8d8996c88ff2bd202c9f1fef728ce5147a2a1097ba2142387c83c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AnimeDubHindi.cs3",
+        "status": 1,
+        "version": 5,
+        "name": "AnimeDubHindi",
+        "internalName": "AnimeDubHindi",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Hindi Dubbed Anime & Donghua Provider",
+        "fileSize": 40166,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://www.animedubhindi.link/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-7c94cd6ad74a7b65d87e3a9dc6e5d0b4c9fb50cfb83212daf3f6d82db8ab1368"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AnimeGG.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "AnimeGG",
+        "internalName": "AnimeGG",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Extracts Anime from Animegg (Subbed & Dubbed)",
+        "fileSize": 34371,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://www.animegg.org/images/anime.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-4cec4d806767849ec93e54b9c6070e273362d9d49f6134658ac8b45030381603"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AnimePlay.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "AnimePlay",
+        "internalName": "AnimePlay",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Hindi Dubbed Anime from Animeplay/AnimeDekho ",
+        "fileSize": 90736,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://dub.animeplay.icu/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-d4f367e86f9bb1371ef74cedb81d85035b783e8ef2662d44ca4dd2188e7d74ed"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AnimeSky.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "AnimeSky",
+        "internalName": "AnimeSky",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Hindi Dubbed Anime from AnimeSky/AnimeSalt",
+        "fileSize": 31841,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://animesky.app/wp-content/uploads/AnimeSkyIcon-193x202.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-c7ee94f33c62fcbeb6f8586c4c843584e79586830f0ed27df435d063d2e353cc"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AnimeVilla.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "AnimeVilla",
+        "internalName": "AnimeVilla",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Hindi Dubbed Anime from AnimeVilla",
+        "fileSize": 42223,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://animevilla.org/wp-content/uploads/2026/04/fevicon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-bab9c74fdc93fea697de297f61a8368fa94d23b351e0bb24abb16080fb6d4c4c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/AniStream.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "AniStream",
+        "internalName": "AniStream",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Watch anime in HD with English Sub and Dub from AniStream",
+        "fileSize": 43942,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://anistream.one/og.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-14d3529bc15c12eeddc53c2aa59c242667a586ef167df2d9de620cba7250f117"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Anizone.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "Anizone",
+        "internalName": "Anizone",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Anizone- Multi Language Anime Provider",
+        "fileSize": 34822,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://anizone.to&size=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-6844705532fb0643aaf2ff7e37fc045ae2d287fcf4f79bd255f9c01eff39cf54"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Cinedoz.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Cinedoz",
+        "internalName": "Cinedoz",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Provider for CineDoze - Hindi Dubbed, BanglaDub, Bollywood, Hollywood Movies & Web Series.",
+        "fileSize": 45554,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "bn",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://cinedoze.tv/wp-content/uploads/2024/05/cropped-4980085-192x192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-ceac6f2bead12bf073b5fbcac686628f12386288f5be1dc41e6eec91c1eb589b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Hdhub4u.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "Hdhub4u",
+        "internalName": "Hdhub4u",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "HDHub4u: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p & 4K \u2014 with direct HubCloud, HubDrive & PlayDrive links.",
+        "fileSize": 63430,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSITZfXuwxUsakRHhrEmSaVZqiMH7H4p_up4kiRZdo27w&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-010391cc9c347a8b1cbea144fc39a6952fed2bbd264f0e50b36e8a3198d0cc6b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/KmMovies.cs3",
+        "status": 1,
+        "version": 5,
+        "name": "KmMovies",
+        "internalName": "KmMovies",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K \u2013 Formerly Khatrimaza.",
+        "fileSize": 68701,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSf3YryFTtZVrX_8Z6jFAsWq0oGz0eYszVKjktbo9r4A&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-9fe01cae105399d9652722ca89bba47a28277c4a1b69f34ca41d5533cee73432"
+    },    
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MovieBox.cs3",
+        "status": 1,
+        "version": 14,
+        "name": "MovieBox",
+        "internalName": "MovieBox",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "MovieBox Native - Pure API Provider with Crypto Bypass",
+        "fileSize": 92218,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxyCx5jlJa_QuGL15KrfB-eZSxoYtxCk5LuwQt2GORog&s",
+        "apiVersion": 1,
+        "fileHash": "sha256-a9ccf2d9bcf5cd69ad43c7cb7aaa6d405d1d8946a97a48958a7b77247e5222a5"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/Movies4u.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Movies4u",
+        "internalName": "Movies4u",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Provider for Hindi Dubbed, Bollywood, Hollywood Movies & Web Series.",
+        "fileSize": 47462,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjjwUiaZ-bUU4lSsCGYnDpvutfFp3Y7oGgY2kc007uWQ&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-0becb39913a0156ee07e0a482625466351b819dbec4dc0e3c5f40979ad720cb2"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MoviesDrive.cs3",
+        "status": 1,
+        "version": 19,
+        "name": "MoviesDrive",
+        "internalName": "MoviesDrive",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "MoviesDrive Hindi - Hindi Dubbed Hollywood & Bollywood Content",
+        "fileSize": 47874,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9FVeP5pJFR8hlvwqlvLzqYKRAVZIEV3sVlEwF9h4Hgg&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-c0db03d1b0c2a9cc151cca2d5e46906bba31363aa2a34aa8d4f0a85af515b4fe"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/MoviesHunt.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "MoviesHunt",
+        "internalName": "MoviesHunt",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Movieshunt Provider for Hindi Dubbed, Bollywood, Hollywood Movies & Web Series.",
+        "fileSize": 44906,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://movieshunt.living/wp-content/uploads/2024/11/favicon-icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-c94731ed1cb22ed377d5f40d1ce167c46f1a71b130982041c1d88e27d890335e"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/NetMovie.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "NetMovie",
+        "internalName": "NetMovie",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "NetMovie Provider",
+        "fileSize": 33590,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "",
+        "apiVersion": 1,
+        "fileHash": "sha256-c40114f5211decfde234f3191e13a5ac04ea1fd469782926dc706b5b8f4a0097"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/OttSource.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "OttSource",
+        "internalName": "OttSource",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "OttSource Plugin Contains - Netflix Hindi, Amazon Prime Video, Disney+,  Jio Hotstar Contents in Multiple Languages",
+        "fileSize": 101086,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGIVII5aKASwt9IhLPtxct5A-tusVMhakCLhX8rz9fvg&s",
+        "apiVersion": 1,
+        "fileHash": "sha256-d209044a1d1b66dcca582896f0847fe6cd890398531eded33b17d9a67896d5ef"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/SDmovies.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "SDmovies",
+        "internalName": "SDmovies",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "Multi language Movies and Tv shows provider",
+        "fileSize": 37014,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama",
+            "Anime",
+            "Torrent"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVw7Kp8FjqMySeOCUuaVDM3VLmAYNs9VYTvo6hsN9J3w&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-42ddc2359d1ef99aa9aa437365acfa075c3ca36d1d79c13553c2a4b6608253db"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/StreamHubOne.cs3",
+        "status": 1,
+        "version": 92,
+        "name": "StreamHubOne",
+        "internalName": "StreamHubOne",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
+        "fileSize": 1419826,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdWgf5WkBjiTbSRttma_-7pIlVrXqIffRSM4ziwosZAQ&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-68976e2100ab2c041ef83979ebc456c9c3619c311918f35395353d67d5d01aa5"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/TamilBlaster.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "TamilBlaster",
+        "internalName": "TamilBlaster",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "TamilBlasters Provider for Tamil, Telugu, Malayalam, Kannada, Hindi & Multi-Audio Movies and Web Series.",
+        "fileSize": 39373,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "ta",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.1tamilblasters.shop/wp-content/uploads/2024/12/cropped-TBLFavi-1-192x192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-752af755100b85d587819683cb9c12362e62bc43624bd0770cccbd2e29c95565"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/TamilToon.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "TamilToon",
+        "internalName": "TamilToon",
+        "authors": [
+            "Toon"
+        ],
+        "description": "TamilTvToons provider for Hindi-dubbed & Tamil Movies & TV shows, Anime and Asian dramas",
+        "fileSize": 46123,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://tamiltvtoons.sbs/wp-content/uploads/2025/10/cropped-photo_2025-05-20_17-44-49.jpg",
+        "apiVersion": 1,
+        "fileHash": "sha256-5e39e236de098ffc66bc89474f7b429e385ffbdf2618eabb7712a37250617328"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/The Movie Flix.cs3",
+        "status": 1,
+        "version": 30,
+        "name": "The Movie Flix",
+        "internalName": "The Movie Flix",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "TheMoviesFlix provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
+        "fileSize": 60319,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm8aCXvmHmwQprmrfgJWTW7nbDEPuSsPlc0rQcOQedng&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-9e6309b8ecea6a56479b9f7f907c4d98f99f2acfce499c46a196bc6c96ace029"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/ToonPlay.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "ToonPlay",
+        "internalName": "ToonPlay",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "ToonPlay :- Hindi Dubbed Anime Provider.",
+        "fileSize": 27228,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://toonplay.in/images/toonplay-logo.webp",
+        "apiVersion": 1,
+        "fileHash": "sha256-ca3eb99cd3094141ced26ab5f094990a14ad3039fd9d4b8e13f882365092c56b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/vegamovies.cs3",
+        "status": 1,
+        "version": 21,
+        "name": "vegamovies",
+        "internalName": "vegamovies",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "VegaMovies Provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
+        "fileSize": 85717,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV5aPN72HeV74XO-eyVXRqLsLNZYWm-4RGX7Cf3VtItg&s",
+        "apiVersion": 1,
+        "fileHash": "sha256-8643abc022dc9fb99d7b03a158f505544cafc6f872326b271810e489edf4be14"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/WatchDrama.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "WatchDrama",
+        "internalName": "WatchDrama",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "WatchDrama \u2014 Free Short Drama Streaming",
+        "fileSize": 34927,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "en",
+        "tvTypes": [
+            "TvSeries",
+            "Anime",
+            "Movie"
+        ],
+        "iconUrl": "https://watchdrama.app/icon.png?utm_source=chatgpt.com",
+        "apiVersion": 1,
+        "fileHash": "sha256-ae656085800cacc31ed0c0d47bc8fbd0f710bb498a2f5b63946155d5f2fd6887"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/ZeeFliz.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "ZeeFliz",
+        "internalName": "ZeeFliz",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
+        "fileSize": 83333,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5C8looYZ2tUsGmYr3-ryJ7tjMp4FDT73B0Q9fzW0qUw&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-023ca5f0780f3fa692a8232ad152ca5ce321c260843c39210039b0ce046cf193"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/ZeeFliz4k.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "ZeeFliz4k",
+        "internalName": "ZeeFliz4k",
+        "authors": [
+            "Sahil.R.B"
+        ],
+        "description": "ZeeFliz4k: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K \u2014",
+        "fileSize": 72236,
+        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh9qCycCQuxjAjhKAONfU_ljw5AEIaTD-gm1bjp2yRug&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-d7d600dfc2a7ea05a2c3fa75323c84dfb1065948408ed449acf8565c7eeb35fc"
     }
 ]
