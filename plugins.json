@@ -993,7 +993,7 @@
             "Sahil.R.B"
         ],
         "description": "OttSource Plugin Contains - Netflix Hindi, Amazon Prime Video, Disney+,  Jio Hotstar Contents in Multiple Languages",
-        "fileSize": 76951,
+        "fileSize": 101086,
         "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
         "language": "hi",
         "tvTypes": [
@@ -1002,7 +1002,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGIVII5aKASwt9IhLPtxct5A-tusVMhakCLhX8rz9fvg&s",
         "apiVersion": 1,
-        "fileHash": "sha256-23648e5e56d9df2e25fdb5120e04e674006298217dc644dea6b5da451267435e"
+        "fileHash": "sha256-d209044a1d1b66dcca582896f0847fe6cd890398531eded33b17d9a67896d5ef"
     },
     {
         "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/SDmovies.cs3",
