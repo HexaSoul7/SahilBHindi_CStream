@@ -400,27 +400,6 @@
         "name": "PikashowProvider"
     },
     {
-        "iconUrl": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/refs/heads/master/Logos/SonyLIVProvider/logo.png",
-        "fileHash": "sha256-7d8f98dba682b987e517c2a6fbd28e55a5d8b08bde615e370b86217103b3234d",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
-        "fileSize": 17356,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Sahil.R.B"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 2,
-        "internalName": "SonyLIVProvider",
-        "description": "SonyLIV movies & shows via jio",
-        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/SonyLIVProvider.cs3",
-        "name": "SonyLIVProvider"
-    },
-    {
         "iconUrl": "https://play-lh.googleusercontent.com/7geBQBtW_yN70BU81Oi2SoZvYsj5VoYrI4FmUNdqWQlchtExJb7XE_1BQysGzgJ6mBU",
         "fileHash": "sha256-1c3df31f88c2ffe5489f32640ca986bd581eb39d098a67cd9ea6e550ae828f98",
         "apiVersion": 1,
@@ -895,30 +874,6 @@
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGIVII5aKASwt9IhLPtxct5A-tusVMhakCLhX8rz9fvg&s",
         "apiVersion": 1,
         "fileHash": "sha256-d209044a1d1b66dcca582896f0847fe6cd890398531eded33b17d9a67896d5ef"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/SDmovies.cs3",
-        "status": 1,
-        "version": 4,
-        "name": "SDmovies",
-        "internalName": "SDmovies",
-        "authors": [
-            "Sahil.R.B"
-        ],
-        "description": "Multi language Movies and Tv shows provider",
-        "fileSize": 37014,
-        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
-        "language": "hi",
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "AsianDrama",
-            "Anime",
-            "Torrent"
-        ],
-        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVw7Kp8FjqMySeOCUuaVDM3VLmAYNs9VYTvo6hsN9J3w&s=10",
-        "apiVersion": 1,
-        "fileHash": "sha256-42ddc2359d1ef99aa9aa437365acfa075c3ca36d1d79c13553c2a4b6608253db"
     },
     {
         "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/TamilBlaster.cs3",
