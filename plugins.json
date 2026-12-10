@@ -1,25 +1,4 @@
-[   {
-        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXTS8723ushGs8JXg1aAsxzxxRgaoWAYsNrtleygq9Uw&s",
-        "fileHash": "sha256-17a4c771e4cced003ac2670a38265a5dc48d792c1a720fbd1f419a6b1cce4ad5",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/HexaSoul7/SahilBHindi_CStream",
-        "fileSize": 31392,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Sahil.R.B"
-        ],
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA"
-        ],
-        "version": 12,
-        "internalName": " AniStream",
-        "url": "https://raw.githubusercontent.com/HexaSoul7/SahilBHindi_CStream/builds/ AniStream.cs3",
-        "name": " AniStream"
-    },
-    {
+[       {
         "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
         "fileHash": "sha256-ab967919347900cc1ae83b796525b0d51309725fdafcd1407c7deceaa8542bc2",
         "apiVersion": 1,
